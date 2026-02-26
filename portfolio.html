@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Your Name</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=JetBrains+Mono:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+    <!-- Neural Network Canvas Background -->
+    <canvas id="neural-canvas"></canvas>
+
+    <div class="content-wrapper">
+        <!-- Navigation -->
+        <nav>
+            <div class="nav-container">
+                <div class="logo">PORTFOLIO</div>
+                <ul class="nav-links">
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#hobbies">Hobbies</a></li>
+                    <li><a href="#research">Research</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-subtitle">Software Engineering & AI/ML Developer</div>
+                <h1 class="hero-title">Vedant Patil</h1>
+                <p class="hero-description">
+                    Building production-ready backend systems, full-stack web platforms, and intelligent ML solutions.
+                    Specialized in scalable system design, database optimization, and deployment-ready AI pipelines.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#about" class="btn btn-secondary">About Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Great Work Showcase -->
+        <section id="showcase">
+            <h2 class="section-title reveal">Featured Work</h2>
+            <p class="section-subtitle reveal">Highlighting my most impactful projects and technical achievements</p>
+
+            <div class="showcase-grid">
+                <div class="showcase-card reveal">
+                    <div class="card-content">
+                        <div class="card-icon">🚀</div>
+                        <h3 class="card-title">StockFlow - Inventory System</h3>
+                        <p class="card-description">
+                            Full-stack cross-platform inventory management with dynamic schemas, real-time analytics dashboard, and JWT-based role access control supporting custom field types.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">React Native</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">MySQL (TiDB)</span>
+                            <span class="tag">JWT Auth</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="showcase-card reveal">
+                    <div class="card-content">
+                        <div class="card-icon">🔍</div>
+                        <h3 class="card-title">Fraud Detection System</h3>
+                        <p class="card-description">
+                            End-to-end ML pipeline processing 6.3M+ transactions with 0.13% fraud rate. Achieved 99% recall with ROC-AUC ≈ 0.999 using XGBoost, featuring domain-driven feature engineering and SHAP explainability.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">XGBoost</span>
+                            <span class="tag">SHAP</span>
+                            <span class="tag">Scikit-learn</span>
+                            <span class="tag">ML Pipeline</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="showcase-card reveal">
+                    <div class="card-content">
+                        <div class="card-icon">🔐</div>
+                        <h3 class="card-title">Loan Credit Approval System</h3>
+                        <p class="card-description">
+                            Backend system automating loan eligibility workflows with 8+ optimized RESTful APIs, Redis + Celery async processing handling 10K+ bulk records, and PostgreSQL optimization (~35% improvement).
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Django</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Redis/Celery</span>
+                            <span class="tag">REST APIs</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2 class="section-title reveal">Projects</h2>
+            <p class="section-subtitle reveal">A collection of my technical projects spanning full-stack development and ML systems</p>
+
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-image">💻</div>
+                    <div class="project-content">
+                        <h3 class="project-title">DevConnect</h3>
+                        <p class="project-description">
+                            Full-stack collaboration platform with JWT authentication, scalable backend routing, optimized frontend build reducing load time by ~25%.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Express</span>
+                            <span class="tag">React</span>
+                            <span class="tag">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-image">🤖</div>
+                    <div class="project-content">
+                        <h3 class="project-title">PromptGuard - Injection Detection</h3>
+                        <p class="project-description">
+                            Transformer-based NLP system detecting malicious prompt injection attacks with adversarial defense techniques and Docker deployment.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Flask</span>
+                            <span class="tag">Transformers</span>
+                            <span class="tag">PyTorch</span>
+                            <span class="tag">Streamlit</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-image">🏠</div>
+                    <div class="project-content">
+                        <h3 class="project-title">AI Real Estate Chat + Search</h3>
+                        <p class="project-description">
+                            GPT-like natural language search converting queries to structured JSON filters with zero-hallucination grounded responses.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">TypeScript</span>
+                            <span class="tag">Google Gemini</span>
+                            <span class="tag">CSV Processing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-image">⚙️</div>
+                    <div class="project-content">
+                        <h3 class="project-title">PostgreSQL Query Optimization</h3>
+                        <p class="project-description">
+                            Designed and optimized 8+ RESTful APIs with structured validation and PostgreSQL indexing achieving ~35% performance improvement.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Django DRF</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Query Optimization</span>
+                            <span class="tag">REST APIs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-image">📊</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Deep Learning Pipeline Automation</h3>
+                        <p class="project-description">
+                            Implemented deep learning pipelines with hyperparameter tuning, improved validation F1-score by ~8% and reduced experimentation time by ~30%.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">TensorFlow</span>
+                            <span class="tag">PyTorch</span>
+                            <span class="tag">Model Evaluation</span>
+                            <span class="tag">Automation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-image">🔗</div>
+                    <div class="project-content">
+                        <h3 class="project-title">Async Task Processing</h3>
+                        <p class="project-description">
+                            Redis + Celery asynchronous task queue handling 10K+ bulk records without blocking API latency in loan processing system.
+                        </p>
+                        <div class="card-tags">
+                            <span class="tag">Redis</span>
+                            <span class="tag">Celery</span>
+                            <span class="tag">Django</span>
+                            <span class="tag">Async Processing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience">
+            <h2 class="section-title reveal">Experience</h2>
+            <p class="section-subtitle reveal">My professional journey and technical growth</p>
+
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-date">Jul 2025 – Present</div>
+                    <h3 class="timeline-title">Deep Learning Intern</h3>
+                    <div class="timeline-company">CyArt (Remote)</div>
+                    <p class="timeline-description">
+                        Developed deep learning pipelines with hyperparameter tuning and model evaluation. Improved validation F1-score by ~8% through feature optimization. Automated evaluation workflows reducing experimentation time by ~30%.
+                    </p>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-date">Jul 2023 – May 2027</div>
+                    <h3 class="timeline-title">Bachelor of Computer Engineering</h3>
+                    <div class="timeline-company">Savitribai Phule Pune University</div>
+                    <p class="timeline-description">
+                        Strong foundations in DSA, OOP, and scalable system design. Specialized in production-ready backend systems, database optimization, and ML pipelines. Currently in 3rd year of 4-year program.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2 class="section-title reveal">About Me</h2>
+            <p class="section-subtitle reveal">Learn more about my background and technical expertise</p>
+
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <p>
+                        I'm a Computer Engineering undergraduate with deep expertise in building production-ready systems across full-stack development and ML. With strong foundations in Data Structures, Object-Oriented Programming, and scalable system design, I specialize in solving complex real-world problems through technology.
+                    </p>
+                    <p>
+                        My journey combines hands-on experience in backend optimization, database architecture, machine learning pipelines, and cloud deployment. I've worked on systems processing millions of transactions, implemented advanced ML models with 99% accuracy, and optimized complex database queries achieving 35%+ performance improvements.
+                    </p>
+                    <p>
+                        I'm passionate about building robust, interpretable, and deployment-ready solutions. Whether it's architecting scalable microservices, developing production ML systems, or optimizing database performance, I focus on creating systems that work reliably at scale with clean, maintainable code.
+                    </p>
+                </div>
+
+                <div class="skills-grid reveal">
+                    <div class="skill-item">
+                        <div class="skill-icon">💻</div>
+                        <div>
+                            <div style="font-weight: 700; margin-bottom: 0.3rem;">Programming</div>
+                            <div style="color: var(--text-secondary); font-size: 0.85rem;">C++, Java, Python, TypeScript</div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">🌐</div>
+                        <div>
+                            <div style="font-weight: 700; margin-bottom: 0.3rem;">Frontend & Mobile</div>
+                            <div style="color: var(--text-secondary); font-size: 0.85rem;">React, React Native, Tailwind CSS</div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">⚙️</div>
+                        <div>
+                            <div style="font-weight: 700; margin-bottom: 0.3rem;">Backend</div>
+                            <div style="color: var(--text-secondary); font-size: 0.85rem;">Django, Flask, Node.js, Express</div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">🗄️</div>
+                        <div>
+                            <div style="font-weight: 700; margin-bottom: 0.3rem;">Databases</div>
+                            <div style="color: var(--text-secondary); font-size: 0.85rem;">PostgreSQL, MySQL, MongoDB, Firebase</div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">🤖</div>
+                        <div>
+                            <div style="font-weight: 700; margin-bottom: 0.3rem;">ML & AI</div>
+                            <div style="color: var(--text-secondary); font-size: 0.85rem;">XGBoost, Scikit-learn, TensorFlow, PyTorch, SHAP</div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">🔧</div>
+                        <div>
+                            <div style="font-weight: 700; margin-bottom: 0.3rem;">DevOps & Tools</div>
+                            <div style="color: var(--text-secondary); font-size: 0.85rem;">Docker, Redis, Celery, Git, CI/CD</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hobbies Section -->
+        <section id="hobbies">
+            <h2 class="section-title reveal">Hobbies & Interests</h2>
+            <p class="section-subtitle reveal">What I enjoy exploring outside of professional work</p>
+
+            <div class="hobbies-grid">
+                <div class="hobby-card reveal">
+                    <div class="hobby-icon">🔬</div>
+                    <h3 class="hobby-title">Research & Innovation</h3>
+                    <p class="hobby-description">Exploring cutting-edge ML techniques, system design patterns, and emerging technologies like quantum computing</p>
+                </div>
+
+                <div class="hobby-card reveal">
+                    <div class="hobby-icon">💡</div>
+                    <h3 class="hobby-title">Problem Solving</h3>
+                    <p class="hobby-description">Competitive programming, algorithm optimization, and solving complex architectural challenges</p>
+                </div>
+
+                <div class="hobby-card reveal">
+                    <div class="hobby-icon">📚</div>
+                    <h3 class="hobby-title">Learning</h3>
+                    <p class="hobby-description">Reading technical papers, following industry blogs, and staying updated with latest framework releases</p>
+                </div>
+
+                <div class="hobby-card reveal">
+                    <div class="hobby-icon">🚀</div>
+                    <h3 class="hobby-title">Building Projects</h3>
+                    <p class="hobby-description">Creating side projects to prototype ideas, experiment with new tech stacks, and solve real-world problems</p>
+                </div>
+
+                <div class="hobby-card reveal">
+                    <div class="hobby-icon">🤝</div>
+                    <h3 class="hobby-title">Collaboration</h3>
+                    <p class="hobby-description">Open-source contributions, knowledge sharing with peers, and mentoring aspiring developers</p>
+                </div>
+
+                <div class="hobby-card reveal">
+                    <div class="hobby-icon">🎮</div>
+                    <h3 class="hobby-title">Gaming</h3>
+                    <p class="hobby-description">Strategy games, exploring game mechanics, and understanding game optimization techniques</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Section -->
+        <section id="research">
+            <h2 class="section-title reveal">Technical Expertise Areas</h2>
+            <p class="section-subtitle reveal">Deep focus areas and specialized technical knowledge</p>
+
+            <div class="research-grid">
+                <div class="research-paper reveal">
+                    <h3 class="paper-title">Scalable Backend Architecture</h3>
+                    <div class="paper-meta">Production Experience • Django, Flask, Node.js</div>
+                    <p class="paper-description">
+                        Expertise in designing modular, scalable backend systems with optimized database architecture. Implemented 8+ RESTful APIs with structured validation, asynchronous task processing (Redis/Celery), and achieved ~35% query performance improvement through indexing strategies.
+                    </p>
+                </div>
+
+                <div class="research-paper reveal">
+                    <h3 class="paper-title">Machine Learning & Data Pipeline Development</h3>
+                    <div class="paper-meta">Active Research • XGBoost, TensorFlow, PyTorch</div>
+                    <p class="paper-description">
+                        Deep expertise in end-to-end ML pipelines including feature engineering, model benchmarking, time-series validation, and deployment. Developed fraud detection systems handling 6.3M+ transactions with 99% recall and integrated SHAP for explainable AI.
+                    </p>
+                </div>
+
+                <div class="research-paper reveal">
+                    <h3 class="paper-title">Full-Stack Development & Mobile Solutions</h3>
+                    <div class="paper-meta">Cross-Platform • React, React Native, MongoDB, PostgreSQL</div>
+                    <p class="paper-description">
+                        Building production-grade full-stack applications from backend API design through frontend optimization. Expertise in JWT authentication, RBAC, real-time analytics dashboards, and cross-device mobile synchronization with 25%+ load time optimization.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume">
+            <h2 class="section-title reveal">Resume</h2>
+            <p class="section-subtitle reveal">Download my resumes tailored for Software Engineering and AI/ML roles</p>
+
+            <div class="resume-grid">
+                <div class="resume-card reveal">
+                    <div class="resume-icon">💻</div>
+                    <h3 class="resume-title">Software Engineering Resume</h3>
+                    <p class="resume-description">
+                        Full-stack development, backend optimization, system design, and deployment expertise. Highlights production systems, database architecture, and scalable web applications.
+                    </p>
+                    <div class="resume-meta">
+                        <span class="resume-tech">Full-Stack</span>
+                        <span class="resume-tech">Backend</span>
+                        <span class="resume-tech">DevOps</span>
+                    </div>
+                    <a href="my_resumeSE.pdf" class="resume-btn" download>📥 Download PDF</a>
+                </div>
+
+                <div class="resume-card reveal">
+                    <div class="resume-icon">🤖</div>
+                    <h3 class="resume-title">AI/ML Resume</h3>
+                    <p class="resume-description">
+                        Machine learning pipelines, deep learning models, data engineering, and AI systems. Emphasizes fraud detection, model optimization, and explainable AI expertise.
+                    </p>
+                    <div class="resume-meta">
+                        <span class="resume-tech">Machine Learning</span>
+                        <span class="resume-tech">Deep Learning</span>
+                        <span class="resume-tech">Data Science</span>
+                    </div>
+                    <a href="my_resumeai.pdf" class="resume-btn" download>📥 Download PDF</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/vedant-patil" class="social-link" title="LinkedIn">💼</a>
+                <a href="https://github.com/vedant27-lab" class="social-link" title="GitHub">🐙</a>
+                <a href="mailto:vedantmpatil27@gmail.com" class="social-link" title="Email">✉️</a>
+                <a href="tel:+919529133995" class="social-link" title="Phone">📱</a>
+            </div>
+            <p class="footer-text">
+                © 2026 Vedant Patil. Pune, Maharashtra, India | vedantmpatil27@gmail.com | +91-9529133995
+            </p>
+        </footer>
+    </div>
+
+    <script src="portfolio.js"></script>
+</body>
+
+</html>
